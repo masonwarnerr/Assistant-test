@@ -1,5 +1,6 @@
 # masonpc inbox
 
+- 2026-11-29: Nov 29 corrections. Holiday films are one stylized Slash look, not photoreal 3D, and they do not restyle to the product. AE posting names come from him, not the dictation. Stop when he says done. No promotions. worker report missing for the film build.
 - 2026-11-28: Nov 28 correction. A generalist or sellable design skill takes no org color and no org type. The test is stripping AI tropes (boxes, lines, all-caps tracked eyebrow tags), not restating the brand. No promotion. worker report missing for the Figma pack.
 - 2026-11-27: Nov 27 corrections. Vendor print art is separate vector PDFs, not a combined PNG. Header type on an arch follows the arch. The revised wheel goes in front in the file he is looking at, with a node link. Do not invent prizes or lock wedge text in auto layout. No promotions. worker report missing for the Figma and PDF export.
 - 2026-11-26: Nov 25 corrections. Booths match the prior booth pages. Variations change headline, imagery, and UI. No mockups unless asked. Product UI may keep small green marks. Startup booths lead with yield and runway. Stickers are laptop-cool word art of Slash, not the logo. Prize-wheel art waits for the vendor template. Promoted the booth rule. worker report missing for the Figma and Melius builds.
