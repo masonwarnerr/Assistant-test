@@ -1,5 +1,6 @@
 # masonpc inbox
 
+- 2026-11-30: Nov 30 corrections. AE handoffs post as Gwen in the AE channel, colloquial, never from his account. A caption and its graphic have to be the same topic, and the graphic has to be complete. Data frames drop the series tag and the logo must not cover type. A web-edit ask covers every child page. No promotions. worker report missing for the graphic rebuild and the Figma move.
 - 2026-11-29: Nov 29 corrections. Holiday films are one stylized Slash look, not photoreal 3D, and they do not restyle to the product. AE posting names come from him, not the dictation. Stop when he says done. No promotions. worker report missing for the film build.
 - 2026-11-28: Nov 28 correction. A generalist or sellable design skill takes no org color and no org type. The test is stripping AI tropes (boxes, lines, all-caps tracked eyebrow tags), not restating the brand. No promotion. worker report missing for the Figma pack.
 - 2026-11-27: Nov 27 corrections. Vendor print art is separate vector PDFs, not a combined PNG. Header type on an arch follows the arch. The revised wheel goes in front in the file he is looking at, with a node link. Do not invent prizes or lock wedge text in auto layout. No promotions. worker report missing for the Figma and PDF export.
